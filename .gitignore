@@ -1,0 +1,11 @@
+# Ignore data files
+311_records_2024.csv
+january_2024_complaints.csv
+# You might also want a general rule for all CSVs to be safe:
+# *.csv
+
+# Other common ignores (ensure these are there too if needed)
+venv/
+__pycache__/
+*.ipynb
+.ipynb_checkpoints/
